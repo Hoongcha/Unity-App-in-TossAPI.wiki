@@ -4,5 +4,5 @@
 
 
 현재 지원하는 기능은 다음과 같습니다.
-- 토스 로그인 [getUserKeyForGame]
-- 리더보드 열기/점수 제출 [openGameCenterLeaderboard,submitGameCenterLeaderBoardScore]
+- [토스 로그인](https://github.com/Hoongcha/Unity-App-in-TossAPI/wiki/토스-로그인) [getUserKeyForGame]
+- [리더보드 열기](https://github.com/Hoongcha/Unity-App-in-TossAPI/wiki/리더보드(랭킹)-열기)/[점수 제출](https://github.com/Hoongcha/Unity-App-in-TossAPI/wiki/리더보드에-점수-보내기)[openGameCenterLeaderboard,submitGameCenterLeaderBoardScore]
