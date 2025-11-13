@@ -1,4 +1,3 @@
-# 백그라운드에서 사운드 끄기
 [백그라운드 , foreground 감지](https://github.com/Hoongcha/Unity-App-in-TossAPI/wiki/백그라운드-,-foreground-감지) 기능을 사용하면 구현이 가능합니다.<br>
 
 ## 구현
