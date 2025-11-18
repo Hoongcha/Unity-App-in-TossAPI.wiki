@@ -1,7 +1,7 @@
 UPM으로 다운 받으면 Sample탭에 코드가 포함되어있습니다. 참고 부탁드립니다.<br>
 해당 기능은 유니티에서만 구현하면 됩니다.<br>
 아래의 코드를 사용합니다.
-```
+```C#
 using System;
 using Hoongcha_TossAPI;
 using TMPro;
